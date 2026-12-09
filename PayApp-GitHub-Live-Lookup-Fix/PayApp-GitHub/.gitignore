@@ -1,0 +1,4 @@
+lookup-backend/node_modules/
+lookup-backend/dist/
+.env
+.DS_Store
